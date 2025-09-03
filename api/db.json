@@ -1,0 +1,55 @@
+{
+  "orders": [
+    {
+      "id": "1",
+      "cliente": "Juan Pérez",
+      "tipo": "Delivery",
+      "estado": "Pendiente",
+      "hora": "2025-08-30T17:45:00Z",
+      "productos": [
+        {
+          "nombre": "Pizza Pepperoni",
+          "cantidad": 2
+        },
+        {
+          "nombre": "Coca Cola 500ml",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "cliente": "Estefano Vilela",
+      "tipo": "Delivery",
+      "estado": "En preparación",
+      "hora": "2025-08-30T17:45:00Z",
+      "productos": [
+        {
+          "nombre": "Pizza Pepperoni",
+          "cantidad": 2
+        },
+        {
+          "nombre": "Coca Cola 500ml",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "cliente": "Francisco Vilela",
+      "tipo": "Delivery",
+      "estado": "Listo",
+      "hora": "2025-08-30T17:45:00Z",
+      "productos": [
+        {
+          "nombre": "Pizza Pepperoni",
+          "cantidad": 2
+        },
+        {
+          "nombre": "Coca Cola 500ml",
+          "cantidad": 1
+        }
+      ]
+    }
+  ]
+}
